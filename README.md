@@ -5,7 +5,7 @@ A kitten that lives on your screen. He jumps, naps and plays. Click to pet him, 
 ## Install
 
 - **[Install on a Windows PC](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.exe)** (Windows 10 and 11, cartoon kitten)
-- **[Install on an Android phone](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.apk)** (Android 8 and up, four lifelike kittens)
+- **[Install on an Android phone](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.apk)** (Android 8 and up, four lifelike kittens that hop from app to app)
 
 ![Four kittens](img/phone.jpg)
 
