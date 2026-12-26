@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flame Kitten: a kitten that lives on your screen</title>
+<meta name="description" content="A playful kitten that jumps, naps and plays on your Windows PC or Android phone. Click to pet him, drag him anywhere, switch him off any time.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flame Kitten">
+<meta property="og:description" content="A kitten that lives on your screen. Install him on your Windows PC or Android phone.">
+<meta property="og:url" content="https://jamesonflex.github.io/FLAME-Kitten/">
+<meta property="og:image" content="https://jamesonflex.github.io/FLAME-Kitten/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFF3E6">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--bg:#FFF3E6;--ink:#43291F;--soft:#6E4C3C;--fire:#B4501A;--fire2:#93400F;--card:#FFFBF7;--edge:#EFD3BD}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:18px/1.55 "Segoe UI",Roboto,system-ui,sans-serif;background:linear-gradient(#FFF3E6 0,#FFEBD8 38%,#FFDFC4 72%,#FFD6B5 100%);min-height:100svh;overflow-x:hidden}
+main{max-width:1040px;margin:0 auto;padding:clamp(28px,6vw,72px) 22px 72px}
+h1{font-size:clamp(2.3rem,7vw,4.2rem);line-height:1.05;letter-spacing:-.025em;margin:0 0 14px;max-width:13ch;text-wrap:balance}
+.lead{font-size:clamp(1.1rem,2.4vw,1.35rem);max-width:36em;margin:0;color:var(--soft)}
+.apps{display:grid;gap:24px;margin-top:36px}
+.app{background:var(--card);border:1px solid var(--edge);border-radius:32px;overflow:hidden;box-shadow:0 18px 44px -22px rgba(147,64,15,.45)}
+.app img{display:block;width:100%;height:auto;aspect-ratio:1600/780;object-fit:cover;border-radius:0 0 46% 54%/0 0 9% 7%}
+.in{padding:22px clamp(20px,4vw,36px) 32px}
+h2{font-size:clamp(1.5rem,3.6vw,2rem);line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.in>p{margin:0 0 20px;color:var(--soft)}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:68px;padding:14px 38px;border-radius:34px;background:var(--fire);color:#fff;font-size:1.35rem;font-weight:700;text-decoration:none;box-shadow:0 12px 26px -10px rgba(147,64,15,.8);transition:background .2s,transform .2s}
+.go:hover{background:var(--fire2);transform:translateY(-2px)}
+.go:focus-visible,summary:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
+.top{display:none;margin:28px 0 0}.top .go{min-height:78px;font-size:1.55rem;padding:16px 48px;border-radius:39px}
+#pc img{aspect-ratio:1600/600;object-position:bottom}
+.note{display:block;margin-top:10px;font-size:1rem;color:var(--soft)}
+ol{margin:24px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
+li{counter-increment:s;position:relative;padding-left:52px;min-height:36px}
+li:before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#FFE3C9;color:var(--fire2);font-weight:700}
+.got{display:none;margin:20px 0 0;padding:14px 20px;border-radius:20px;background:#FFE3C9;font-weight:600}
+.in>.got{margin:20px 0 0}
+.started .got{display:block}
+.other{display:none;margin:28px 0 0;padding:18px 22px;border-radius:22px;background:var(--card);border:1px solid var(--edge)}
+.safe{margin-top:44px;max-width:44em}
+.safe p{margin:0 0 12px}
+@media (min-width:860px){.solo .app:first-child .in,.app .in{padding-bottom:38px}.apps:not(.solo){grid-template-columns:1fr 1fr;align-items:start}}
+@media (max-width:520px){.go{width:100%;padding:14px 18px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>A kitten that lives on your screen</h1>
+<p class="lead">He jumps around, naps and chases butterflies while you work. Click to pet him, drag him anywhere, and switch him off whenever you like.</p>
+<div class="top" id="top"><a class="go" id="main" href="Flame-Kitten.exe" download>Install on this PC</a><span class="note" id="mainnote"></span></div>
+<p class="other" id="other"></p>
+
+<div class="apps" id="apps">
+<section class="app" id="pc">
+<img src="img/pc.jpg" width="1600" height="780" alt="The cartoon flame point kitten sitting, batting at a butterfly, leaping and sleeping">
+<div class="in">
+<h2>For your Windows PC</h2>
+<p>The cartoon flame point kitten, for Windows 10 and 11.</p>
+<a class="go" href="Flame-Kitten.exe" download>Install on this PC</a>
+<span class="note">Small download, under 1 MB. Free.</span>
+<p class="got" role="status">Your download has started. Now follow the steps below.</p>
+<ol>
+<li>Open <b>Flame-Kitten.exe</b> from your Downloads.</li>
+<li>If a blue box says <b>Windows protected your PC</b>, choose <b>More info</b>, then <b>Run anyway</b>. It appears because this is a homemade app without a paid publisher certificate. Only continue if you know who sent you this page.</li>
+<li>The kitten hops up onto your screen. Drag the file to your desktop, and double-click it any time to turn him on or off.</li>
+</ol>
+</div>
+</section>
+
+<section class="app" id="phone">
+<img src="img/phone.jpg" width="1600" height="780" alt="Four realistic kittens on a garden patio: flame point, Russian blue, tabby, and black and white">
+<div class="in">
+<h2>For your Android phone</h2>
+<p>Four lifelike kittens to choose from, for Android 8 and up.</p>
+<a class="go" href="Flame-Kitten.apk" download>Install on this phone</a>
+<span class="note">Under 2 MB. Free test version. Not for iPhone.</span>
+<p class="got" role="status">Your download has started. Now follow the steps below.</p>
+<ol>
+<li>Open <b>Flame-Kitten.apk</b> when it finishes downloading.</li>
+<li>If your phone asks, allow installs from your browser. It asks because the app isn't in the Play Store yet.</li>
+<li>Open the app, tap <b>Let him out to play</b>, and turn on <b>Display over other apps</b>.</li>
+</ol>
+</div>
+</section>
+</div>
+
+<section class="safe">
+<h2>What he can and can't do</h2>
+<p>He has no internet access code, no ads and no account. He doesn't read your files, your typing or what's on your screen. On a PC, he only checks where your windows are so he can sit on them.</p>
+<p>He never starts by himself on a PC. To remove him, turn him off and delete the file. On a phone, uninstall him like any other app.</p>
+</section>
+</main>
+<script>
+(function(){
+  var ua=navigator.userAgent,apps=document.getElementById('apps'),pc=document.getElementById('pc'),ph=document.getElementById('phone'),o=document.getElementById('other');
+  var android=/Android/i.test(ua),win=/Windows NT/i.test(ua);
+  var top=document.getElementById('top'),main=document.getElementById('main'),mn=document.getElementById('mainnote'),mine=android?ph:pc;
+  if(android){main.href='Flame-Kitten.apk';main.textContent='Install on this phone';mn.textContent='Free. Android 8 and up. Next steps are just below.';}
+  else mn.textContent='Free. Windows 10 and 11. Next steps are just below.';
+  if(android||win)top.style.display='block';
+  main.addEventListener('click',function(){mine.classList.add('started');mine.querySelector('.got').scrollIntoView({block:'center'});});
+  if(android){apps.insertBefore(ph,pc);apps.classList.add('solo');pc.querySelector('.go').textContent='Download for a PC';}
+  else if(win){apps.classList.add('solo');ph.querySelector('.go').textContent='Download for Android';}
+  else{o.style.display='block';o.textContent='He needs a Windows PC or an Android phone, so he won\u2019t run on this device. Open this page on one of those to install him.';
+    pc.querySelector('.go').textContent='Download for Windows';ph.querySelector('.go').textContent='Download for Android';}
+  document.querySelectorAll('.app .go').forEach(function(a){a.addEventListener('click',function(){a.closest('.app').classList.add('started');});});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# Flame Kitten
+
+A kitten that lives on your screen. He jumps, naps and plays. Click to pet him, drag him anywhere, switch him off any time.
+
+## Install
+
+- **[Install on a Windows PC](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.exe)** (Windows 10 and 11, cartoon kitten)
+- **[Install on an Android phone](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.apk)** (Android 8 and up, four lifelike kittens)
+
+![Four kittens](img/phone.jpg)
+
+## On a PC
+
+1. Open **Flame-Kitten.exe** from your Downloads.
+2. If Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**. This is a homemade app without a paid publisher certificate, so only continue if you know who sent you here.
+3. Drag the file to your desktop. Double-click it to turn him on or off.
+
+No ads, no account, no internet access code.
+
+(c) 2026 Jameson Stephenson. All rights reserved.
