@@ -4,7 +4,7 @@ A kitten that lives on your screen. He jumps, naps and plays. Click to pet him, 
 
 ## Install
 
-- **[Install on a Windows PC](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.exe)** (Windows 10 and 11, cartoon kitten)
+- **[Install on a Windows PC](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.exe)** (Windows 10 and 11, four lifelike kittens that leap from window to window)
 - **[Install on an Android phone](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.apk)** (Android 8 and up, four lifelike kittens that hop from app to app)
 
 ![Four kittens](img/phone.jpg)
@@ -14,6 +14,7 @@ A kitten that lives on your screen. He jumps, naps and plays. Click to pet him, 
 1. Double-click **Flame-Kitten.exe** in your Downloads.
 2. If Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**. This is a homemade app without a paid publisher certificate, so only continue if you know who sent you here.
 3. Drag the file to your desktop. Double-click it to turn him on or off.
+4. Right-click him to choose a different kitten. Hold the mouse on him for 3 seconds to send him home.
 
 If nothing happens, right-click the file, choose **Properties**, tick **Unblock**, choose **OK**, then double-click it again.
 
