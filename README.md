@@ -11,9 +11,11 @@ A kitten that lives on your screen. He jumps, naps and plays. Click to pet him, 
 
 ## On a PC
 
-1. Open **Flame-Kitten.exe** from your Downloads.
+1. Double-click **Flame-Kitten.exe** in your Downloads.
 2. If Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**. This is a homemade app without a paid publisher certificate, so only continue if you know who sent you here.
 3. Drag the file to your desktop. Double-click it to turn him on or off.
+
+If nothing happens, right-click the file, choose **Properties**, tick **Unblock**, choose **OK**, then double-click it again.
 
 No ads, no account, no internet access code.
 
