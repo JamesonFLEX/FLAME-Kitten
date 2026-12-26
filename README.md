@@ -1,13 +1,13 @@
 # Flame Kitten
 
-A kitten that lives on your screen. He runs, jumps, naps and plays. Choose a Flame Point or a Russian Blue. Click to pet him, drag him anywhere, switch him off any time.
+A kitten that lives on your screen. He runs, jumps, naps and plays. Choose a Flame Point, Russian Blue, Tabby, or Cookies & Cream. Click to pet him, drag him anywhere, switch him off any time.
 
 ## Install
 
-- **[Install on a Windows PC](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.exe)** (Windows 10 and 11, about 16 MB)
-- **[Install on an Android phone](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.apk)** (Android 8 and up, about 19 MB)
+- **[Install on a Windows PC](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.exe)** (Windows 10 and 11, about 55 MB)
+- **[Install on an Android phone](https://github.com/JamesonFLEX/FLAME-Kitten/raw/main/Flame-Kitten.apk)** (Android 8 and up, about 65 MB)
 
-![Flame Point and Russian Blue kittens](img/phone.jpg)
+![Four kittens](img/phone.jpg)
 
 ## On a PC
 
